@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up — TIAS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            background: #0d0d1a;
+            display: flex; align-items: center; justify-content: center;
+            overflow: hidden;
+        }
+        .blob {
+            position: fixed; border-radius: 50%;
+            filter: blur(90px); opacity: 0.22; z-index: 0;
+            animation: drift 12s ease-in-out infinite;
+        }
+        .blob1 { width: 480px; height: 480px; background: #9b59b6; top: -140px; right: -140px; animation-delay: 0s; }
+        .blob2 { width: 420px; height: 420px; background: #5b4fcf; bottom: -120px; left: -120px; animation-delay: 4s; }
+        .blob3 { width: 280px; height: 280px; background: #e040fb; top: 35%; left: 60%; animation-delay: 2s; }
+        @keyframes drift {
+            0%, 100% { transform: translate(0,0) rotate(0deg); }
+            33% { transform: translate(20px,-20px) rotate(5deg); }
+            66% { transform: translate(-15px,15px) rotate(-3deg); }
+        }
+        .card {
+            position: relative; z-index: 1;
+            background: rgba(255,255,255,0.04);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 38px 38px 32px;
+            width: 390px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.08);
+        }
+        .top-tag {
+            display: inline-block;
+            background: rgba(155,89,182,0.2);
+            border: 1px solid rgba(155,89,182,0.35);
+            color: #d4a8f7; font-size: 11px; font-weight: 600;
+            padding: 4px 12px; border-radius: 20px;
+            letter-spacing: 0.8px; text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+        .logo h1 { font-size: 26px; font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 6px; }
+        .logo p { font-size: 13.5px; color: rgba(255,255,255,0.4); line-height: 1.5; margin-bottom: 24px; }
+        .form-group { margin-bottom: 14px; }
+        label { display: block; font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.5); margin-bottom: 7px; }
+        .input-wrap { position: relative; }
+        .input-icon { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); font-size: 15px; opacity: 0.6; }
+        input {
+            width: 100%; padding: 11px 14px 11px 38px;
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 10px; font-size: 14px; color: #fff;
+            outline: none; font-family: 'Inter', sans-serif;
+            transition: border-color 0.2s, background 0.2s;
+        }
+        input::placeholder { color: rgba(255,255,255,0.25); }
+        input:focus { border-color: rgba(155,89,182,0.7); background: rgba(155,89,182,0.1); }
+        .btn {
+            width: 100%; padding: 12px;
+            background: linear-gradient(135deg, #7c3aed 0%, #9b59b6 100%);
+            color: #fff; border: none; border-radius: 10px;
+            font-size: 14px; font-weight: 600; cursor: pointer;
+            margin-top: 6px; font-family: 'Inter', sans-serif;
+            transition: opacity 0.2s, transform 0.15s;
+            box-shadow: 0 4px 20px rgba(124,58,237,0.35);
+        }
+        .btn:hover { opacity: 0.9; transform: translateY(-1px); }
+        .btn:active { transform: translateY(0); }
+        .error {
+            background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.25);
+            color: #fca5a5; border-radius: 8px; padding: 9px 13px;
+            font-size: 13px; margin-bottom: 14px;
+        }
+        .footer { text-align: center; margin-top: 20px; font-size: 13px; color: rgba(255,255,255,0.35); }
+        .footer a { color: #d4a8f7; text-decoration: none; font-weight: 500; }
+        .footer a:hover { color: #fff; }
+        .sep { display: flex; align-items: center; gap: 10px; margin: 20px 0 0; }
+        .sep hr { flex: 1; border: none; border-top: 1px solid rgba(255,255,255,0.08); }
+        .sep span { font-size: 12px; color: rgba(255,255,255,0.2); }
+    </style>
+</head>
+<body>
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+
+    <div class="card">
+        <div class="top-tag">🎓 TIAS Chatbot</div>
+        <div class="logo">
+            <h1>Let's get you<br>started ✨</h1>
+            <p>Create your account and start exploring TIAS.</p>
+        </div>
+
+        {% if error %}<div class="error">{{ error }}</div>{% endif %}
+
+        <form method="POST">
+            {% csrf_token %}
+            <div class="form-group">
+                <label>Username</label>
+                <div class="input-wrap">
+                    <span class="input-icon">👤</span>
+                    <input type="text" name="username" placeholder="pick a username" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <div class="input-wrap">
+                    <span class="input-icon">🔑</span>
+                    <input type="password" name="password" placeholder="••••••••" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <div class="input-wrap">
+                    <span class="input-icon">🔒</span>
+                    <input type="password" name="confirm" placeholder="••••••••" required>
+                </div>
+            </div>
+            <button type="submit" class="btn">Create Account →</button>
+        </form>
+
+        <div class="sep"><hr><span>or</span><hr></div>
+        <div class="footer">Already have an account? <a href="{% url 'login' %}">Log in</a></div>
+    </div>
+</body>
+</html>

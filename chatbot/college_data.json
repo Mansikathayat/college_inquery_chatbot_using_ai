@@ -1,0 +1,352 @@
+
+{
+  "college": "Tecnia Institute of Advanced Studies",
+  "short_name": "TIAS",
+  "language": "English",
+  "faqs": [
+    {
+      "question": "What is the full name of TIAS?",
+      "answer": "TIAS stands for Tecnia Institute of Advanced Studies."
+    },
+    {
+      "question": "Where is TIAS located?",
+      "answer": "Tecnia Institute of Advanced Studies is located in the PSP Institutional Area, Madhuban Chowk, Rohini, New Delhi - 110085."
+    },
+    {
+      "question": "What is the official website of TIAS?",
+      "answer": "You can visit the official website at https://tiastc.tecnia.in/."
+    },
+    {
+      "question": "How can I contact the college?",
+      "answer": "You can contact TIAS at 011-27555122, 011-27555123, or 011-27555124."
+    },
+    {
+      "question": "What is the admission email address?",
+      "answer": "You can contact the college at admissiontias@tecnia.in or directortias@tecnia.in."
+    },
+    {
+      "question": "What are the college office timings?",
+      "answer": "The official contact page lists office contact hours as 9:00 AM to 6:00 PM. Please confirm before visiting."
+    },
+    {
+      "question": "Is TIAS affiliated with GGSIPU?",
+      "answer": "Yes. Tecnia Institute of Advanced Studies is affiliated with Guru Gobind Singh Indraprastha University (GGSIPU)."
+    },
+    {
+      "question": "Is TIAS approved by AICTE?",
+      "answer": "The official TIAS admission information states that the institute is approved by AICTE. Approval details may vary by programme."
+    },
+    {
+      "question": "Is TIAS recognized by UGC?",
+      "answer": "The institute states that it is recognized under Section 2(f) of the UGC Act."
+    },
+    {
+      "question": "Is TIAS NAAC accredited?",
+      "answer": "The official TIAS website describes the institute as NAAC accredited with an A Grade. Please check the official website for the current accreditation cycle."
+    },
+    {
+      "question": "Which courses are offered at TIAS?",
+      "answer": "The official website lists MBA, BBA, MCA, BCA, MAMC, BAJMC or BA (Journalism and Mass Communication), B.Com (Hons.), and M.Clin.Psy. Check the latest admission notice for current availability."
+    },
+    {
+      "question": "Does TIAS offer BCA?",
+      "answer": "Yes, BCA is listed among the programmes offered by TIAS. Check the latest admission brochure for eligibility and admission details."
+    },
+    {
+      "question": "Does TIAS offer MCA?",
+      "answer": "Yes, MCA is listed among the programmes offered by TIAS. You can check the official MCA page at https://tiastc.tecnia.in/mca-introduction/."
+    },
+    {
+      "question": "Does TIAS offer MBA?",
+      "answer": "Yes, MBA is listed among the programmes offered by TIAS. Contact the admission office for the latest eligibility, fees, and admission process."
+    },
+    {
+      "question": "Does TIAS offer BBA?",
+      "answer": "Yes, BBA is listed among the programmes offered by TIAS. Please check the latest admission brochure for details."
+    },
+    {
+      "question": "Does TIAS offer B.Com Honours?",
+      "answer": "Yes, B.Com (Hons.) is listed among the programmes offered by TIAS."
+    },
+    {
+      "question": "Does TIAS offer journalism courses?",
+      "answer": "Yes, the institute lists BAJMC or BA (Journalism and Mass Communication), as well as MAMC."
+    },
+    {
+      "question": "Does TIAS offer Clinical Psychology?",
+      "answer": "M.Clin.Psy. is listed on the official TIAS admission page. Contact the institute to confirm current availability and eligibility."
+    },
+    {
+      "question": "How can I apply for admission?",
+      "answer": "Visit https://tiastc.tecnia.in/admission-2026-27/ and follow the instructions for your chosen programme."
+    },
+    {
+      "question": "How can I get admission in TIAS?",
+      "answer": "Check the eligibility criteria for your programme, follow the applicable university admission process, and complete the required registration and documentation."
+    },
+    {
+      "question": "What is the admission process at TIAS?",
+      "answer": "The admission process depends on the programme. Check the latest TIAS admission notice and the relevant GGSIPU admission guidelines."
+    },
+    {
+      "question": "What is the admission registration fee?",
+      "answer": "The registration amount can vary. Please check the current admission notice or contact the admission office for the exact amount."
+    },
+    {
+      "question": "Can I pay admission fees online?",
+      "answer": "The TIAS admission information lists online payment among the available payment methods. Follow the instructions provided during admission."
+    },
+    {
+      "question": "Can I pay the admission fee by card?",
+      "answer": "The official admission information states that card payments are accepted. Confirm the currently available payment options with the admission office."
+    },
+    {
+      "question": "Can I pay through a demand draft?",
+      "answer": "The official admission information lists demand draft as a payment option. Please verify the latest instructions before making a payment."
+    },
+    {
+      "question": "Which documents are required for admission?",
+      "answer": "Documents may include your Class 10 certificate, Class 12 certificate or diploma, graduation documents for postgraduate courses, character certificate, category certificate if applicable, entrance examination or counselling documents if applicable, income certificate, gap certificate if applicable, medical fitness certificate, photographs, and residence certificate. Check the latest programme-specific list."
+    },
+    {
+      "question": "Is a graduation certificate required for MCA admission?",
+      "answer": "Postgraduate admission may require a graduation certificate or final detailed marks certificate. Confirm the current document requirements with TIAS."
+    },
+    {
+      "question": "Is a gap certificate required?",
+      "answer": "A gap certificate may be required if applicable to your academic history. Please check the current admission instructions."
+    },
+    {
+      "question": "Are passport-size photographs required?",
+      "answer": "The admission information lists passport-size and stamp-size photographs among the required documents. Confirm the required number for your admission session."
+    },
+    {
+      "question": "What is the eligibility for MCA?",
+      "answer": "The TIAS MCA information lists eligible qualifications such as BCA, relevant computer science or IT degrees, or a three-year bachelor's degree with Mathematics or specified related subjects at the qualifying level. The page specifies minimum marks requirements, with relaxation for reserved categories. Please verify the latest GGSIPU brochure for exact criteria."
+    },
+    {
+      "question": "Can a BCA graduate apply for MCA?",
+      "answer": "BCA is listed as an eligible qualification for MCA on the TIAS website, subject to the current admission rules and minimum marks requirements."
+    },
+    {
+      "question": "Is Mathematics required for MCA?",
+      "answer": "The requirement depends on your qualifying degree and the applicable GGSIPU admission rules. Check the latest MCA eligibility criteria or contact admissions."
+    },
+    {
+      "question": "What is the eligibility for BCA?",
+      "answer": "BCA eligibility depends on the current university admission rules, qualifying subjects, and minimum marks. Please consult the latest admission brochure."
+    },
+    {
+      "question": "What is the eligibility for MBA?",
+      "answer": "MBA eligibility and entrance examination requirements depend on the current university admission rules. Check the latest MBA admission brochure."
+    },
+    {
+      "question": "Is an entrance exam required for admission?",
+      "answer": "Entrance examination or counselling requirements depend on the programme and the current admission rules. Check the relevant TIAS and GGSIPU notices."
+    },
+    {
+      "question": "Does TIAS accept CUET scores?",
+      "answer": "Entrance examination requirements can vary by programme and admission session. Please consult the latest official admission notice to confirm whether CUET scores are accepted."
+    },
+    {
+      "question": "Does TIAS accept CET scores?",
+      "answer": "The applicable CET or other entrance examination requirements depend on the programme and current admission rules. Check the official admission notice."
+    },
+    {
+      "question": "What is the fee structure at TIAS?",
+      "answer": "Fees vary by programme and academic session. Please check the latest official fee notice or contact the admission office for the exact fee structure."
+    },
+    {
+      "question": "What is the BCA fee?",
+      "answer": "Please contact the TIAS admission office or consult the latest official fee notice for the current BCA fee."
+    },
+    {
+      "question": "What is the MCA fee?",
+      "answer": "Please contact the TIAS admission office or consult the latest official fee notice for the current MCA fee."
+    },
+    {
+      "question": "What is the MBA fee?",
+      "answer": "Please check the latest official fee notice or contact the admission office for the current MBA fee."
+    },
+    {
+      "question": "Are scholarships available at TIAS?",
+      "answer": "The TIAS website provides scholarship information, including references to National Scholarship Portal and GGSIPU schemes. Eligibility and availability depend on the scheme and current rules."
+    },
+    {
+      "question": "Can reserved category students apply for scholarships?",
+      "answer": "Eligible students may be able to apply for applicable government or university scholarship schemes. Check the current eligibility conditions and deadlines."
+    },
+    {
+      "question": "Are EWS scholarships available?",
+      "answer": "The TIAS scholarship information refers to schemes that may include EWS support. Please verify current eligibility, documents, and deadlines."
+    },
+    {
+      "question": "How can I apply for a scholarship?",
+      "answer": "Visit https://tiastc.tecnia.in/scholarship/ and check the relevant scheme's application process, eligibility, and deadlines."
+    },
+    {
+      "question": "Is attendance compulsory at TIAS?",
+      "answer": "The TIAS admission information states that 75 percent attendance is mandatory. Please also follow the latest university and programme rules."
+    },
+    {
+      "question": "What happens if my attendance is below 75 percent?",
+      "answer": "Attendance shortages may affect examination eligibility under applicable university rules. Contact your department to understand your specific situation."
+    },
+    {
+      "question": "Does TIAS have a library?",
+      "answer": "Yes, TIAS has a central air-conditioned library with programme-related books, reference materials, journals, reports, and other academic resources."
+    },
+    {
+      "question": "What is available in the college library?",
+      "answer": "The library provides academic books, reference books, encyclopedias, dictionaries, journals, project works, dissertations, and reports."
+    },
+    {
+      "question": "What are the library timings?",
+      "answer": "Please contact the college or library staff for the latest library opening and closing timings."
+    },
+    {
+      "question": "Does TIAS have computer labs?",
+      "answer": "Yes, the official facilities page lists a computer centre and laboratories."
+    },
+    {
+      "question": "Does TIAS provide Wi-Fi?",
+      "answer": "The institute's official admission information describes the campus as Wi-Fi enabled."
+    },
+    {
+      "question": "Does TIAS have a cafeteria?",
+      "answer": "Yes, TIAS has a cafeteria that provides food, refreshments, and lunch facilities."
+    },
+    {
+      "question": "What are the cafeteria timings?",
+      "answer": "Please confirm the current cafeteria timings with the college."
+    },
+    {
+      "question": "What are the cafeteria prices?",
+      "answer": "Cafeteria prices may change. Please check the prices directly at the campus cafeteria."
+    },
+    {
+      "question": "Does TIAS provide hostel facilities?",
+      "answer": "The TIAS website describes hostel facilities for boys and girls, including AC and non-AC options. Contact the institute to confirm current availability, location, and charges."
+    },
+    {
+      "question": "What is the hostel fee?",
+      "answer": "The current hostel fee has not been confirmed here. Please contact TIAS for availability, room options, and the latest charges."
+    },
+    {
+      "question": "Does TIAS provide transport facilities?",
+      "answer": "Please contact the college office to confirm current transport routes, availability, and charges."
+    },
+    {
+      "question": "Does TIAS have a medical facility?",
+      "answer": "The institute lists a medical room and first-aid facilities. Its student services information also mentions hospital arrangements."
+    },
+    {
+      "question": "Is there a hospital near TIAS?",
+      "answer": "The official student services page mentions Saroj Super Speciality Hospital and Bhagwan Mahavir Hospital in connection with student medical services."
+    },
+    {
+      "question": "Does TIAS provide placement assistance?",
+      "answer": "The institute has a placement cell and provides career-related support. Placement outcomes depend on the programme, employer requirements, and individual performance."
+    },
+    {
+      "question": "Does TIAS guarantee placements?",
+      "answer": "No placement outcome should be treated as guaranteed. Contact the placement cell for current placement information, eligibility, and company-specific details."
+    },
+    {
+      "question": "What is the average package at TIAS?",
+      "answer": "Please contact the placement cell for verified, programme-specific placement statistics from the latest graduating batch."
+    },
+    {
+      "question": "Which companies visit TIAS for placements?",
+      "answer": "Recruiters and placement activities can change each year. Check the official placement page at https://tiastc.tecnia.in/placements/ for available updates."
+    },
+    {
+      "question": "Does TIAS provide internships?",
+      "answer": "Internship opportunities depend on the programme, employer, and current placement activities. Contact your department or placement cell for available opportunities."
+    },
+    {
+      "question": "Does TIAS have sports facilities?",
+      "answer": "The institute's student welfare information lists sports and activities such as cricket, basketball, badminton, football, volleyball, tennis, athletics, and other games."
+    },
+    {
+      "question": "Does TIAS organize events?",
+      "answer": "The institute publishes information about academic and student activities. Check the official website and college notices for upcoming events."
+    },
+    {
+      "question": "Does TIAS have an incubation centre?",
+      "answer": "The official facilities page lists the Tecnia Incubator and an Intellectual Property Rights Cell."
+    },
+    {
+      "question": "Does TIAS have an AI and Robotics centre?",
+      "answer": "The official facilities page lists Centres of Excellence, including AI and Robotics."
+    },
+    {
+      "question": "Does TIAS provide accessibility facilities?",
+      "answer": "The institute's facilities information lists accessibility provisions such as ramps, lifts, tactile pathways, wheelchair-accessible seating, and accessible reading spaces."
+    },
+    {
+      "question": "Where can I find official college notices?",
+      "answer": "Visit the official TIAS website and look for the notices or announcements section for current updates."
+    },
+    {
+      "question": "Where can I check admission updates?",
+      "answer": "Visit https://tiastc.tecnia.in/admission-2026-27/ for admission-related information and updates."
+    },
+    {
+      "question": "Where can I find GGSIPU admission information?",
+      "answer": "Visit the official GGSIPU admissions portal at https://ipu.admissions.nic.in/."
+    },
+    {
+      "question": "How can I access the student ERP?",
+      "answer": "The student ERP portal is available at https://erp.tecnia.in/. Use your authorized login details."
+    },
+    {
+      "question": "Can I get a callback from the admission office?",
+      "answer": "The official contact page lists callback numbers +91-9212080412 and +91-9212080415. Contact the college during the listed office hours."
+    },
+    {
+      "question": "How do I reach the TIAS campus?",
+      "answer": "TIAS is located in the PSP Institutional Area, near Madhuban Chowk, Rohini, New Delhi - 110085. Use a navigation app for directions."
+    },
+    {
+      "question": "Is TIAS in Rohini, Delhi?",
+      "answer": "Yes, Tecnia Institute of Advanced Studies is located in Rohini, New Delhi."
+    },
+    {
+      "question": "Can I visit the college for admission enquiries?",
+      "answer": "You can contact the admission office first to confirm visiting hours, required documents, and whether an appointment is needed."
+    },
+    {
+      "question": "How can I check my admission status?",
+      "answer": "Check the relevant university admission portal and your official communications. You may also contact the TIAS admission office for guidance."
+    },
+    {
+      "question": "How can I confirm whether a course is available this year?",
+      "answer": "Check the latest TIAS admission notice or contact the admission office because programme availability may change by academic session."
+    },
+    {
+      "question": "Thank you",
+      "answer": "You're welcome! If you have any more questions about Tecnia Institute of Advanced Studies, feel free to ask."
+    },
+    {
+      "question": "Hello",
+      "answer": "Hello! Welcome to the TIAS College Inquiry Chatbot. How can I help you today?"
+    },
+    {
+      "question": "Hi",
+      "answer": "Hi! I can help you with TIAS courses, admissions, eligibility, fees, facilities, scholarships, and contact details."
+    },
+    {
+      "question": "What can you help me with?",
+      "answer": "I can answer common questions about TIAS, including courses, admission procedures, eligibility, documents, fees, scholarships, library facilities, hostel information, and placements."
+    },
+    {
+      "question": "I need more information",
+      "answer": "Please tell me which information you need: courses, admission, eligibility, fees, scholarships, campus facilities, or placements."
+    },
+    {
+      "question": "I cannot find my answer",
+      "answer": "Sorry, I do not have a verified answer to that question yet. Please contact TIAS at 011-27555122, 011-27555123, or 011-27555124, or visit https://tiastc.tecnia.in/."
+    }
+  ]
+}
